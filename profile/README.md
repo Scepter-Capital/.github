@@ -6,9 +6,7 @@ We help founders and owners of software and tech companies sell, acquire, or pre
 
 ---
 
-## Open-source tools for founders and acquirers
-
-Free, run-it-yourself tools for the questions founders ask before they ever call a banker: what is my company worth, what do I do with an unsolicited offer, and what will I actually take home.
+## Free tools for founders and acquirers
 
 ### Selling
 
@@ -61,14 +59,14 @@ Star or watch this org to get updates.
 - AI and AI infrastructure
 - Healthtech, medtech and edtech
 
-Sell-side: companies with $5M+ in annual revenue.
-Buy-side: companies building through acquisition.
+- Sell-side: companies with $5M+ in annual revenue.
+- Buy-side: companies building through acquisition.
 
 ---
 
 ## Who's behind it
 
-**Alex Balca**, Founder and Principal. Spent most of his career on the buy-side working in private equity and a publicly traded software company.
+**Alex Balca**, Founder and Principal. Career spent on the buy-side, at a private equity firm and a publicly traded software company, evaluating 50+ acquisitions.
 
 ---
 
