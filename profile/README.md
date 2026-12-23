@@ -11,6 +11,7 @@ We help founders and owners of software and tech companies sell, acquire, or pre
 ### Selling
 
 **[Seller's Readiness Assessment](https://www.sceptercapital.net/resources/sellers-readiness-assessment)**
+
 Most founders find out how ready they are in diligence, when it is too late to fix anything. This free assessment scores your company on the 12 factors buyers price, in about four minutes.
 
 What buyers pay for:
@@ -52,20 +53,14 @@ Install in Claude Code:
 ### Acquiring
 
 **[Buy-Side Readiness Scorecard](https://www.sceptercapital.net/resources/buy-side-readiness-scorecard)**
+
 For software companies planning to grow through acquisition. Score your buy-side readiness in five minutes and get your report on screen.
 
 **[Weekly Cash Flow Forecast](https://www.sceptercapital.net/resources/weekly-cash-flow-forecast)**
+
 A free Excel template: a rolling weekly cash flow forecast. Know exactly how much cash you can commit to a deal, and when.
 
-### Coming soon: open-source agent
-
-Run-it-yourself AI tools for the questions founders ask before they ever call a banker. Everything runs on your own machine, so your numbers stay with you.
-
-- **What is my company worth?** A realistic valuation range from public software benchmarks, and what moves it.
-- **I got an unsolicited offer. What now?** What the offer is really worth after earnouts, rollover and escrow, and what to ask before you reply.
-- **What will I actually take home?** From headline price to cash in your pocket.
-
-Star or watch this org to get updates.
+If it's useful, star the repo so other founders can find it.
 
 ---
 
