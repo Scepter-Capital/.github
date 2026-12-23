@@ -50,6 +50,8 @@ Install in Claude Code:
     /plugin marketplace add Scepter-Capital/software-exit-agent
     /plugin install software-exit-agent@scepter-capital
 
+If it's useful, star the repo so other founders can find it.
+
 ### Acquiring
 
 **[Buy-Side Readiness Scorecard](https://www.sceptercapital.net/resources/buy-side-readiness-scorecard)**
@@ -59,8 +61,6 @@ For software companies planning to grow through acquisition. Score your buy-side
 **[Weekly Cash Flow Forecast](https://www.sceptercapital.net/resources/weekly-cash-flow-forecast)**
 
 A free Excel template: a rolling weekly cash flow forecast. Know exactly how much cash you can commit to a deal, and when.
-
-If it's useful, star the repo so other founders can find it.
 
 ---
 
@@ -72,9 +72,10 @@ If it's useful, star the repo so other founders can find it.
 - AI and AI infrastructure
 - Healthtech, medtech and edtech
 
-- Sell-side: companies with $5M+ in annual revenue.
-- Buy-side: companies building through acquisition.
+Company Size: 
 
+- Sell-side: companies with $5M+ in annual revenue.
+- Buy-side: companies with $20M+ in annual revenue. 
 ---
 
 ## Who's behind it
