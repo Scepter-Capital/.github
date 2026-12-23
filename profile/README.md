@@ -75,7 +75,7 @@ A free Excel template: a rolling weekly cash flow forecast. Know exactly how muc
 Company Size: 
 
 - Sell-side: companies with $5M+ in annual revenue.
-- Buy-side: companies with $20M+ in annual revenue. 
+- Buy-side: companies with $25M+ in annual revenue. 
 ---
 
 ## Who's behind it
