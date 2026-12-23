@@ -31,6 +31,24 @@ What buyers discount for:
 
 You get your score on screen and a personalized report on closing the gaps, ranked by impact on value.
 
+### Open-source: Software Exit Agent
+
+**[software-exit-agent](https://github.com/Scepter-Capital/software-exit-agent)**
+
+A free AI agent for the questions founders ask before they ever call a banker. Works in Claude Code, Claude Desktop, Cursor and other MCP clients. Everything runs on your own machine, so your numbers stay with you.
+
+- **What is my company worth?** A realistic range based on real private SaaS acquisitions, and what moves it.
+- **I got an unsolicited offer. What now?** What the offer is really worth after earnouts, rollover and escrow, and what to ask before you reply.
+- **What will I actually take home?** From headline price to cash in your pocket, including investor preferences and escrow.
+- **Am I ready to sell?** A buyer's-eye snapshot across the 12 factors buyers price, with a one-click link into the full Seller's Readiness Assessment.
+
+No finance background needed. It asks plain questions, finds the numbers in tools like Stripe and QuickBooks, and does the math.
+
+Install in Claude Code:
+
+    /plugin marketplace add Scepter-Capital/software-exit-agent
+    /plugin install software-exit-agent@scepter-capital
+
 ### Acquiring
 
 **[Buy-Side Readiness Scorecard](https://www.sceptercapital.net/resources/buy-side-readiness-scorecard)**
